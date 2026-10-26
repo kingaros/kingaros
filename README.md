@@ -1,13 +1,15 @@
-<p align="center">
-  <!-- Эпичная гифка с Астой (Черный Клевер) -->
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3lzYWJvMGZ2NWdydTNpOXJ4am1sYTZzOW1vYzZ4NWw5Z3Y3cWR6OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/800kUwm8UIpbG/giphy.gif" width="100%" alt="Asta Black Clover Banner" />
-</p>
-
-<!-- Анимированный хакерский никнейм в зеленом стиле (Matrix typing) -->
-<p align="center">
+<!-- Блок с анимированным фоном Матрицы и темно-синим никнеймом поверх него -->
+<div align="center" style="position: relative; width: 100%; background: url('https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3NpZjBjcXo1ZHlsMHVvOTcwbjVtdDVpa3lxbXZrcG8yZGRrNWx3bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/sULKEgD5VvFYQsELoU/giphy.gif') center center / cover no-repeat; padding: 40px 0; border-radius: 10px;">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00FF66&center=true&vcenter=true&width=600&lines=TechnoPyrobyte;Backend+Engineer;Security+Explorer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1000&color=00BFFF&center=true&vcenter=true&width=600&lines=TechnoPyrobyte;Backend+Engineer;Security+Explorer" alt="Typing SVG" />
   </a>
+</div>
+
+<br>
+
+<!-- Эпичная гифка с Астой (Черный Клевер) -->
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3lzYWJvMGZ2NWdydTNpOXJ4am1sYTZzOW1vYzZ4NWw5Z3Y3cWR6OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/800kUwm8UIpbG/giphy.gif" width="100%" alt="Asta Black Clover Banner" />
 </p>
 
 <p align="center">
@@ -51,7 +53,7 @@
 
 <p align="center">
   <!-- Сетка иконок в стильном темном формате -->
-  <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,redis,docker,linux,arch,git,github,idea,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,linux,arch,git,github,idea&theme=dark" />
 </p>
 
 <details>
@@ -69,7 +71,7 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TechnoPyrobyte&color=00ff66&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=TechnoPyrobyte&color=00BFFF&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 <p align="center">
