@@ -1,12 +1,12 @@
 <p align="center">
-  <!-- Анимированный баннер с терминалом и неоновым кибер-вайбом -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0f172a&height=250&section=header&text=TechnoPyrobyte&fontSize=70&fontColor=00F0FF&animation=twinkling&fontAlignY=38" width="100%" alt="Header Banner" />
+  <!-- Эпичная гифка с Астой (Черный Клевер) -->
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3lzYWJvMGZ2NWdydTNpOXJ4am1sYTZzOW1vYzZ4NWw5Z3Y3cWR6OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/800kUwm8UIpbG/giphy.gif" width="100%" alt="Asta Black Clover Banner" />
 </p>
 
-<!-- Анимированная печатающаяся строка как в терминале -->
+<!-- Анимированный хакерский никнейм в зеленом стиле (Matrix typing) -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F0FF&center=true&vcenter=true&width=600&lines=Backend+Engineer+%7C+Java+%26+Spring+Boot;Building+Scalable+SaaS+%26+Automation;Night+Explorer+of+Digital+Underground" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00FF66&center=true&vcenter=true&width=600&lines=TechnoPyrobyte;Backend+Engineer;Security+Explorer" alt="Typing SVG" />
   </a>
 </p>
 
@@ -51,7 +51,7 @@
 
 <p align="center">
   <!-- Сетка иконок в стильном темном формате -->
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,linux,arch,git,github,idea&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,redis,docker,linux,arch,git,github,idea,postman&theme=dark" />
 </p>
 
 <details>
@@ -68,17 +68,8 @@
 
 ---
 
-### ⚡ Cyber Space
-
 <p align="center">
-  <!-- Крутая киберпанк / хакерская гифка -->
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Npa2V2OW41azRzMmRhaTN1OGMyOTZ3ZDV1YXp1b3JpMXZkNWMyOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L05HgB2h6qICDs5Sms/giphy.gif" width="70%" alt="Hacker Cyberpunk Animation" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TechnoPyrobyte&color=00f0ff&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=TechnoPyrobyte&color=00ff66&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 <p align="center">
