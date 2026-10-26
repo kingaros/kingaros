@@ -68,15 +68,11 @@
 
 ---
 
-### 📊 Digital Activity & Analytics
+### ⚡ Cyber Space
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TechnoPyrobyte&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=00F0FF&icon_color=00F0FF" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechnoPyrobyte&layout=compact&theme=tokyonight&hide_border=true&title_color=00F0FF" width="48%" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TechnoPyrobyte&theme=tokyonight&hide_border=true&ring=00F0FF&fire=00F0FF" width="97%" alt="GitHub Streak" />
+  <!-- Крутая киберпанк / хакерская гифка -->
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Npa2V2OW41azRzMmRhaTN1OGMyOTZ3ZDV1YXp1b3JpMXZkNWMyOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L05HgB2h6qICDs5Sms/giphy.gif" width="70%" alt="Hacker Cyberpunk Animation" />
 </p>
 
 ---
