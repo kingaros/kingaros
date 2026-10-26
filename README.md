@@ -1,6 +1,6 @@
 <p align="center">
   <!-- Баннер с Моргартом из Героев Энвелла -->
-  <img src="https://pin.it/2oTSIp0WQ" width="100%" alt="Morgarth Heroes of Envell Banner" style="border-radius: 10px;" />
+  <img src="https://i.pinimg.com/1200x/03/d2/e2/03d2e26e7dc46fec02cd8e89c493de56.jpg" width="100%" alt="Morgarth Heroes of Envell Banner" style="border-radius: 10px;" />
 </p>
 
 <!-- Строка 1: Никнейм (Крупно, темно-синий) -->
