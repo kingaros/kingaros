@@ -51,7 +51,7 @@
 
 <p align="center">
   <!-- Сетка иконок в стильном темном формате -->
-  <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,redis,docker,linux,arch,git,github,idea,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,linux,arch,git,github,idea&theme=dark" />
 </p>
 
 <details>
