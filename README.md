@@ -1,15 +1,20 @@
-<!-- Блок с анимированным фоном Матрицы и темно-синим никнеймом поверх него -->
-<div align="center" style="position: relative; width: 100%; background: url('https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3NpZjBjcXo1ZHlsMHVvOTcwbjVtdDVpa3lxbXZrcG8yZGRrNWx3bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/sULKEgD5VvFYQsELoU/giphy.gif') center center / cover no-repeat; padding: 40px 0; border-radius: 10px;">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1000&color=00BFFF&center=true&vcenter=true&width=600&lines=TechnoPyrobyte;Backend+Engineer;Security+Explorer" alt="Typing SVG" />
-  </a>
-</div>
-
-<br>
-
-<!-- Эпичная гифка с Астой (Черный Клевер) -->
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3lzYWJvMGZ2NWdydTNpOXJ4am1sYTZzOW1vYzZ4NWw5Z3Y3cWR6OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/800kUwm8UIpbG/giphy.gif" width="100%" alt="Asta Black Clover Banner" />
+  <!-- Баннер с Моргартом из Героев Энвелла -->
+  <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/1953816/09d3c52e-c351-4081-a7b3-8be202e8d356/1920x1080" width="100%" alt="Morgarth Heroes of Envell Banner" style="border-radius: 10px;" />
+</p>
+
+<!-- Строка 1: Никнейм (Крупно, темно-синий) -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&pause=1000&color=0055FF&center=true&vcenter=true&width=600&lines=TechnoPyrobyte" alt="Nickname SVG" />
+  </a>
+</p>
+
+<!-- Строка 2: Скиллы и роли (Печатающиеся роли, неоново-голубой) -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00BFFF&center=true&vcenter=true&width=600&lines=Backend+Engineer+(Java+%26+Spring);System+Architect+%26+Automation;Night+Explorer+of+Digital+Underground" alt="Skills SVG" />
+  </a>
 </p>
 
 <p align="center">
