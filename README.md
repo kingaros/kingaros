@@ -1,5 +1,6 @@
-<pre align="center">
-<code style="color: #00BFFF;">
+<p align="center">
+  <code style="color: #00BFFF;">
+    <pre style="display: inline-block; text-align: left; background: transparent; margin: 0; padding: 0;">
   ███╗   ███╗██╗███╗   ██╗███████╗██████╗██████╗  █████╗ ███████╗████████╗
   ████╗ ████║██║████╗  ██║██╔════╝██╔════╝██╔══██╗██╔══██╗██╔════╝╚══██╔══╝
   ██╔████╔██║██║██╔██╗ ██║█████╗  ██║     ██████╔╝███████║█████╗     ██║   
@@ -15,8 +16,9 @@
                      ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝
 
                         ───  1.12.2 • 2020 - 2022  ───
-</code>
 </pre>
+  </code>
+</p>
 <!-- Строка 1: Никнейм (Крупно, темно-синий) -->
 <p align="center">
   <a href="https://git.io/typing-svg">
